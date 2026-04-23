@@ -1,0 +1,4 @@
+interface:
+  display_name: "BrowserControl"
+  short_description: "用 Playwright CLI 计划并操作真实 Chrome"
+  default_prompt: "使用 $browser-control 通过 Playwright CLI 打开真实 Chrome，制定计划，并完成浏览器任务。"
